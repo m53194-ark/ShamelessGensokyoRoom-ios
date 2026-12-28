@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSPrivacyAccessedAPITypes</key>
+	<array>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSUserDefaults</string>
+			<key>NSPrivacyAccessedAPITypeValue</key>
+			<string>CA92.1</string>
+		</dict>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSFileCreationDate</string>
+			<key>NSPrivacyAccessedAPITypeValue</key>
+			<string>CAA1.1</string>
+		</dict>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSFileModificationDate</string>
+			<key>NSPrivacyAccessedAPITypeValue</key>
+			<string>CAA1.2</string>
+		</dict>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSDiskUsageLong</string>
+			<key>NSPrivacyAccessedAPITypeValue</key>
+			<string>CACA.1</string>
+		</dict>
+	</array>
+	<key>NSPrivacyTracking</key>
+	<false/>
+	<key>NSPrivacyCollectedDataTypes</key>
+	<array>
+		<dict>
+			<key>NSPrivacyCollectedDataType</key>
+			<string>NSPrivacyCollectedDataTypeOther</string>
+		</dict>
+	</array>
+	
+</dict>
+</plist>
