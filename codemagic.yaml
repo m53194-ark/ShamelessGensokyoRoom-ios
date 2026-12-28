@@ -4,6 +4,14 @@ workflows:
     instance_type: mac_mini_m2
     max_build_duration: 60
     scripts:
+      - name: Fetch LFS files, unpack Godot xcframework
+        script: |
+          git lfs install
+          git lfs pull
+          cat splits/xcfw.aa > /tmp/xcfw.tar.gz
+          tar -xzf /tmp/xcfw.tar.gz
+          ls -la ShamelessGensokyoRoom.xcframework/ios-arm64/libgodot.a
+          ls -lh ShamelessGensokyoRoom.pck
       - name: Unpack Godot xcframework
         script: |
           cat splits/xcfw.aa > /tmp/xcfw.tar.gz
