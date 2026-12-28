@@ -25,6 +25,7 @@ jobs:
 
       - name: Build (unsigned)
         run: |
+          set -o pipefail
           xcodebuild \
             -project ShamelessGensokyoRoom.xcodeproj \
             -scheme ShamelessGensokyoRoom \
@@ -35,17 +36,23 @@ jobs:
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
-            build | tee build.log
+            build 2>&1 | tee build.log
+          echo "=== ERROR LINES ==="
+          grep -n "error:" build.log | head -40 || true
+          echo "=== LAST 40 LINES ==="
+          tail -40 build.log
 
       - name: Package IPA
         run: |
           APP=$(find ./build -type d -name 'ShamelessGensokyoRoom.app' | head -1)
           echo "APP=$APP"
           ls -la "$APP"
+          ls -lh "$APP"/*.pck
           mkdir -p Payload
           cp -R "$APP" Payload/
           zip -qry ShamelessGensokyoRoom-unsigned.ipa Payload
           ls -lh ShamelessGensokyoRoom-unsigned.ipa
+          test -s ShamelessGensokyoRoom-unsigned.ipa
 
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
