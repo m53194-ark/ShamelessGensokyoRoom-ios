@@ -12,12 +12,6 @@ workflows:
           tar -xzf /tmp/xcfw.tar.gz
           ls -la ShamelessGensokyoRoom.xcframework/ios-arm64/libgodot.a
           ls -lh ShamelessGensokyoRoom.pck
-      - name: Unpack Godot xcframework
-        script: |
-          cat splits/xcfw.aa > /tmp/xcfw.tar.gz
-          tar -xzf /tmp/xcfw.tar.gz
-          ls -la ShamelessGensokyoRoom.xcframework/ios-arm64/libgodot.a
-          ls -lh ShamelessGensokyoRoom.pck
       - name: Validate project files
         script: |
           plutil -lint ShamelessGensokyoRoom/ShamelessGensokyoRoom-Info.plist
