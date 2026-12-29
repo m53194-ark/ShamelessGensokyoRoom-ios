@@ -18,12 +18,6 @@
 		D0BCFE7818AEBFEB004A7AAE /* ShamelessGensokyoRoom.pck in Resources */ = {isa = PBXBuildFile; fileRef = D0BCFE7718AEBFEB004A7AAE /* ShamelessGensokyoRoom.pck */; };
 		F965960D2BC2C3A800579C7E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F965960C2BC2C3A800579C7E /* PrivacyInfo.xcprivacy */; };
 				58A999000000000000000006 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 58A999000000000000000005 /* Launch Screen.storyboard */; };
-		EE00000000AA00EE00CC /* ふしだら幻想郷_patch_1.07-1.07.2.pck in Resources */ = {isa = PBXBuildFile; fileRef = EE00000000AA00EE00BB /* ふしだら幻想郷_patch_1.07-1.07.2.pck */; };
-		EE01010000AA00EE01CC /* ふしだら幻想郷_patch_1.07.2-1.07.3.pck in Resources */ = {isa = PBXBuildFile; fileRef = EE01010000AA00EE01BB /* ふしだら幻想郷_patch_1.07.2-1.07.3.pck */; };
-		EE02020000AA00EE02CC /* ふしだら幻想郷_patch_1.07.3-1.07.4.pck in Resources */ = {isa = PBXBuildFile; fileRef = EE02020000AA00EE02BB /* ふしだら幻想郷_patch_1.07.3-1.07.4.pck */; };
-		EE03030000AA00EE03CC /* ふしだら幻想郷_patch_1.07.4-1.07.5.pck in Resources */ = {isa = PBXBuildFile; fileRef = EE03030000AA00EE03BB /* ふしだら幻想郷_patch_1.07.4-1.07.5.pck */; };
-		EE04040000AA00EE04CC /* ふしだら幻想郷_patch_1.07.5-1.07.6.pck in Resources */ = {isa = PBXBuildFile; fileRef = EE04040000AA00EE04BB /* ふしだら幻想郷_patch_1.07.5-1.07.6.pck */; };
-		EE05050000AA00EE05CC /* ふしだら幻想郷_patch_1.07.6-1.07.7.pck in Resources */ = {isa = PBXBuildFile; fileRef = EE05050000AA00EE05BB /* ふしだら幻想郷_patch_1.07.6-1.07.7.pck */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -57,12 +51,6 @@
 		D0BCFE7718AEBFEB004A7AAE /* ShamelessGensokyoRoom.pck */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ShamelessGensokyoRoom.pck"; sourceTree = "<group>"; };
 		F965960C2BC2C3A800579C7E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 				58A999000000000000000005 /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
-		EE00000000AA00EE00BB /* ふしだら幻想郷_patch_1.07-1.07.2.pck */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ふしだら幻想郷_patch_1.07-1.07.2.pck"; sourceTree = "<group>"; };
-		EE01010000AA00EE01BB /* ふしだら幻想郷_patch_1.07.2-1.07.3.pck */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ふしだら幻想郷_patch_1.07.2-1.07.3.pck"; sourceTree = "<group>"; };
-		EE02020000AA00EE02BB /* ふしだら幻想郷_patch_1.07.3-1.07.4.pck */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ふしだら幻想郷_patch_1.07.3-1.07.4.pck"; sourceTree = "<group>"; };
-		EE03030000AA00EE03BB /* ふしだら幻想郷_patch_1.07.4-1.07.5.pck */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ふしだら幻想郷_patch_1.07.4-1.07.5.pck"; sourceTree = "<group>"; };
-		EE04040000AA00EE04BB /* ふしだら幻想郷_patch_1.07.5-1.07.6.pck */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ふしだら幻想郷_patch_1.07.5-1.07.6.pck"; sourceTree = "<group>"; };
-		EE05050000AA00EE05BB /* ふしだら幻想郷_patch_1.07.6-1.07.7.pck */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ふしだら幻想郷_patch_1.07.6-1.07.7.pck"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 		
@@ -87,12 +75,6 @@
 			children = (
 				1F1575711F582BE20003B888 /* dylibs */,
 				D0BCFE7718AEBFEB004A7AAE /* ShamelessGensokyoRoom.pck */,
-			EE00000000AA00EE00BB /* ふしだら幻想郷_patch_1.07-1.07.2.pck */,
-			EE01010000AA00EE01BB /* ふしだら幻想郷_patch_1.07.2-1.07.3.pck */,
-			EE02020000AA00EE02BB /* ふしだら幻想郷_patch_1.07.3-1.07.4.pck */,
-			EE03030000AA00EE03BB /* ふしだら幻想郷_patch_1.07.4-1.07.5.pck */,
-			EE04040000AA00EE04BB /* ふしだら幻想郷_patch_1.07.5-1.07.6.pck */,
-			EE05050000AA00EE05BB /* ふしだら幻想郷_patch_1.07.6-1.07.7.pck */,
 				D0BCFE4118AEBDA2004A7AAE /* ShamelessGensokyoRoom */,
 				D0BCFE3618AEBDA2004A7AAE /* Frameworks */,
 				D0BCFE3518AEBDA2004A7AAE /* Products */,
@@ -210,12 +192,6 @@
 								58A999000000000000000006 /* Launch Screen.storyboard in Resources */,
 				D0BCFE4618AEBDA2004A7AAE /* InfoPlist.strings in Resources */,
 				F965960D2BC2C3A800579C7E /* PrivacyInfo.xcprivacy in Resources */,
-				EE00000000AA00EE00CC /* ふしだら幻想郷_patch_1.07-1.07.2.pck in Resources */,
-				EE01010000AA00EE01CC /* ふしだら幻想郷_patch_1.07.2-1.07.3.pck in Resources */,
-				EE02020000AA00EE02CC /* ふしだら幻想郷_patch_1.07.3-1.07.4.pck in Resources */,
-				EE03030000AA00EE03CC /* ふしだら幻想郷_patch_1.07.4-1.07.5.pck in Resources */,
-				EE04040000AA00EE04CC /* ふしだら幻想郷_patch_1.07.5-1.07.6.pck in Resources */,
-				EE05050000AA00EE05CC /* ふしだら幻想郷_patch_1.07.6-1.07.7.pck in Resources */,
 				
 			);
 			runOnlyForDeploymentPostprocessing = 0;
